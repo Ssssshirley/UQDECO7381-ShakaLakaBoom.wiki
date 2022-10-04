@@ -1,2 +1,2 @@
-Welcome to the UQDECO7381-ShakaLakaBoom wiki!
+# Welcome to Team ShakaLaka Boom wiki!
 
