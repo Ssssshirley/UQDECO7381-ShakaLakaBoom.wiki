@@ -7,12 +7,12 @@ After team discussion, we decided to move the APP platform from a smartwatch to 
 <img width="716" alt="Team" src="https://user-images.githubusercontent.com/90772163/193829905-e4ea60f6-bd36-40d2-b835-00c07e568e36.png">
 
 
+# Technology Used
+
 
 # Reference List
 Merzian, R., Quicke, A., Bennett, E., Campbell, R., & Swann, T. (2019). Climate of the nation 2019: Tracking Australia’s attitudes towards climate change and energy. APO. https://doi.org/10.3316/apo.257786
 
-
-# Technology Used
 
 
 
