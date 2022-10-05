@@ -5,6 +5,5 @@ Please start from [Introduction](https://github.com/Ssssshirley/UQDECO7381-Shaka
 
 Here is the overall [project plan](https://github.com/Ssssshirley/UQDECO7381-ShakaLakaBoom/wiki/Project-Plan), it also includes some project assumptions and risks.  
 <br/>
-
 Please find our initial [project features outline](https://github.com/Ssssshirley/UQDECO7381-ShakaLakaBoom/wiki/Project-Feature) in this page.
 
