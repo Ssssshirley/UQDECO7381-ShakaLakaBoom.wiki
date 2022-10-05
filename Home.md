@@ -7,5 +7,5 @@ Here is the overall [project plan](https://github.com/Ssssshirley/UQDECO7381-Sha
 <br/>
 After the confirmation of our proposal topic, we arrange one online meeting to discuss it. Going through the original proposal is compulsory before joining this session. The details of [Disussion of the original proposal](https://github.com/Ssssshirley/UQDECO7381-ShakaLakaBoom/wiki/Functional-Confirmation-Process#discussion-of-original-proposal) are recorded.
 
-Please find our initial [project features outline](https://github.com/Ssssshirley/UQDECO7381-ShakaLakaBoom/wiki/Project-Features) in this page.
+Please find our initial [project features outline](https://github.com/Ssssshirley/UQDECO7381-ShakaLakaBoom/wiki/Project-Feature) in this page.
 
