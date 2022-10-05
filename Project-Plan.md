@@ -14,15 +14,16 @@
 
 
 # Potential Risks
-1. Security Risk: There should be a database to store the users’ information . Thus, it should be highly aware that the system could be hacked, which might cause personal information to be stolen.
-2. Privacy Risk: Some users may feel uncomfortable sharing their personal data, so it is possible that users will think the system aggressive if the build team makes the data sharing compulsory.
-3. Project Risk: According to the team meeting and previous experience, specifically, there are some aspects of project risk which the build team should take attention to.
-a)Process Risk: The building team could be late for the final submission of the project.
-b) System Capability Risk: The building team may make mistakes or deviate from the initial
-proposal, which causes the low system capability .
-c) Technical Risk: Some functions could not be successfully implemented by the build team
-because no one is familiar with the corresponding technology.
-d) Collaboration Risk: The collaboration risk can appear when there are some problems with
-team communication.
-e) Environmental Risk: One of the typical environmental risks is the pandemic. In addition, a
-poor working environment could also slow down the entire working process.
+**Security Risk**  
+There should be a database to store the users’ information . Thus, it should be highly aware that the system could be hacked, which might cause personal information to be stolen.  
+<br/>
+**Privacy Risk**  
+Some users may feel uncomfortable sharing their personal data, so it is possible that users will think the system aggressive if the build team makes the data sharing compulsory.  
+<br/>
+**Project Risk**  
+According to the team meeting and previous experience, specifically, there are some aspects of project risk which the build team should take attention to.  
+* Process Risk: The building team could be late for the final submission of the project.
+* System Capability Risk: The building team may make mistakes or deviate from the initial proposal, which causes the low system capability .
+* Technical Risk: Some functions could not be successfully implemented by the build team because no one is familiar with the corresponding technology.
+* Collaboration Risk: The collaboration risk can appear when there are some problems with team communication.
+* Environmental Risk: One of the typical environmental risks is the pandemic. In addition, a poor working environment could also slow down the entire working process.
